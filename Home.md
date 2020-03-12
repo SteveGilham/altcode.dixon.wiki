@@ -32,7 +32,7 @@ You need this helper package
 ```
 nuget BlackFox.VsWhere >= 1.0.0
 ```
-in your `paket` directives, and locate the FxCop VS2019 location like
+in your `paket` directives, and FxCop under a VS2019 install like
 ```
 let fxcop =
   if Environment.isWindows
@@ -44,7 +44,7 @@ let fxcop =
     |> Seq.tryHead
   else None
 ```
-Install tools from the dummy project like (replacing `{dummy}` with whatever you called it
+Install Dixon (and any other tools) from the dummy project like (replacing `{dummy}` with whatever you called it
 ```
 DotNet.restore (fun o ->
   { o with
