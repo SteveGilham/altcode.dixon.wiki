@@ -14,7 +14,7 @@ I've used a dummy .csproj to install locally tooling packages that aren't `dotne
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net47</TargetFramework>
+    <TargetFramework>net472</TargetFramework>
   </PropertyGroup>
 
   <ItemGroup>
